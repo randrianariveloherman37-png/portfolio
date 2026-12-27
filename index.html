@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herman Randrianarivelo | Freelance Digital & Web</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #090d16 0%, #111827 100%);
+      color: #f1f5f9;
+      line-height: 1.6;
+      padding: 16px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border: 1px solid #10b981;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .lang-switch button {
+      background: #0f172a;
+      color: #94a3b8;
+      border: 1px solid #334155;
+      padding: 5px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 12px;
+      margin-left: 4px;
+    }
+    .lang-switch button.active {
+      background: #0284c7;
+      color: #ffffff;
+      border-color: #38bdf8;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .avatar-circle {
+      width: 86px;
+      height: 86px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0284c7, #10b981);
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px auto;
+      border: 3px solid #38bdf8;
+      box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+    }
+    h1 {
+      font-size: 26px;
+      color: #38bdf8;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: #e2e8f0;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+    .location {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+    .about {
+      background: #0f172a;
+      padding: 18px;
+      border-radius: 12px;
+      border-left: 4px solid #38bdf8;
+      font-size: 14px;
+      color: #cbd5e1;
+      margin-bottom: 26px;
+    }
+    h2 {
+      font-size: 18px;
+      color: #f8fafc;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 6px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .service-card {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .service-card h3 {
+      font-size: 15px;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    .service-card p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .skill-tag {
+      background: #334155;
+      color: #e2e8f0;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 12.5px;
+    }
+    .contact-box {
+      background: #0f172a;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #334155;
+    }
+    .contact-box p {
+      font-size: 14px;
+      color: #cbd5e1;
+      margin-bottom: 16px;
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn {
+      display: block;
+      padding: 13px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      text-align: center;
+    }
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .btn-email {
+      background: #0284c7;
+      color: #ffffff;
+    }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span class="badge" data-fr="● Disponible pour missions" data-en="● Available for projects">● Disponible pour missions</span>
+      <div class="lang-switch">
+        <button id="btn-fr" class="active" onclick="setLang('fr')">FR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="avatar-circle">HR</div>
+      <h1>Herman Randrianarivelo</h1>
+      <div class="subtitle" data-fr="Assistant Virtuel • Rédacteur Web SEO • Intégrateur Web" data-en="Virtual Assistant • SEO Content Writer • Web Integrator">Assistant Virtuel • Rédacteur Web SEO • Intégrateur Web</div>
+      <div class="location">📍 Mahajanga, Madagascar (Remote / International)</div>
+    </header>
+
+    <div class="about" data-fr="Professionnel polyvalent et rigoureux, j'accompagne les entreprises et entrepreneurs internationaux dans leurs projets numériques : assistance virtuelle, rédaction de contenu SEO, transcription audio/vidéo, gestion de données sur Google Workspace et création de sites web modernes." data-en="Versatile and detail-oriented digital professional helping international businesses and entrepreneurs with virtual assistance, SEO content writing, audio/video transcription, Google Workspace data management, and modern website creation.">
+      Professionnel polyvalent et rigoureux, j'accompagne les entreprises et entrepreneurs internationaux dans leurs projets numériques : assistance virtuelle, rédaction de contenu SEO, transcription audio/vidéo, gestion de données sur Google Workspace et création de sites web modernes.
+    </div>
+
+    <h2 data-fr="Mes Services Professionnels" data-en="Professional Services">Mes Services Professionnels</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3 data-fr="🎧 Assistance Virtuelle & Google Workspace" data-en="🎧 Virtual Assistance & Google Workspace">🎧 Assistance Virtuelle & Google Workspace</h3>
+        <p data-fr="Gestion d'e-mails clients, saisie et organisation sur Google Sheets, mise en page Google Docs et recherche web à distance." data-en="Client email management, Google Sheets data entry and organization, Google Docs formatting, and remote web research.">Gestion d'e-mails clients, saisie et organisation sur Google Sheets, mise en page Google Docs et recherche web à distance.</p>
+      </div>
+      <div class="service-card">
+        <h3 data-fr="✍️ Rédaction Web SEO & Traduction" data-en="✍️ SEO Web Writing & Translation">✍️ Rédaction Web SEO & Traduction</h3>
+        <p data-fr="Rédaction d'articles de blog optimisés SEO, fiches produits et traduction précise (Français, Anglais, Malagasy)." data-en="SEO-optimized blog articles, product descriptions, and accurate translation (French, English, Malagasy).">Rédaction d'articles de blog optimisés SEO, fiches produits et traduction précise (Français, Anglais, Malagasy).</p>
+      </div>
+      <div class="service-card">
+        <h3 data-fr="🎙️ Transcription & Data Annotation IA" data-en="🎙️ Transcription & AI Data Annotation">🎙️ Transcription & Data Annotation IA</h3>
+        <p data-fr="Transcription fidèle de fichiers audio et vidéo, évaluation et étiquetage de données pour l'intelligence artificielle." data-en="Accurate audio and video transcription, data evaluation, and labeling for artificial intelligence models.">Transcription fidèle de fichiers audio et vidéo, évaluation et étiquetage de données pour l'intelligence artificielle.</p>
+      </div>
+      <div class="service-card">
+        <h3 data-fr="💻 Création de Sites Web & Retouche Photo" data-en="💻 Website Creation & Photo Retouching">💻 Création de Sites Web & Retouche Photo</h3>
+        <p data-fr="Intégration de pages web modernes et responsives (HTML5, CSS3, JavaScript) et création visuelle." data-en="Modern, responsive web page integration (HTML5, CSS3, JavaScript) and clean visual design.">Intégration de pages web modernes et responsives (HTML5, CSS3, JavaScript) et création visuelle.</p>
+      </div>
+    </div>
+
+    <h2 data-fr="Compétences & Langues" data-en="Skills & Languages">Compétences & Langues</h2>
+    <div class="skills">
+      <span class="skill-tag">Français (Courant)</span>
+      <span class="skill-tag">English (Working Proficiency)</span>
+      <span class="skill-tag">Malagasy (Natif)</span>
+      <span class="skill-tag">Google Workspace</span>
+      <span class="skill-tag">HTML5 / CSS3 / JS</span>
+      <span class="skill-tag">Rédaction SEO</span>
+      <span class="skill-tag">AI Data Training</span>
+    </div>
+
+    <div class="contact-box">
+      <p data-fr="Prêt à démarrer une collaboration ? Contactez-moi directement :" data-en="Ready to start working together? Contact me directly:">Prêt à démarrer une collaboration ? Contactez-moi directement :</p>
+      <div class="btn-group">
+        <a href="https://wa.me/261384159253" target="_blank" class="btn btn-whatsapp">💬 WhatsApp : +261 38 41 592 53</a>
+        <a href="mailto:randrianariveloherman37@gmail.com" class="btn btn-email">✉️ randrianariveloherman37@gmail.com</a>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 Herman Randrianarivelo — Mahajanga, Madagascar
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.querySelectorAll('[data-' + lang + ']').forEach(function(el) {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    }
+  </script>
+</body>
+</html>
